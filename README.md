@@ -1,5 +1,9 @@
 # 🤖 Machine Learning Projects Portfolio
 
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&labelColor=2b2b2b&logo=scikitlearn&logoColor=white" alt="scikit--learn">
+<img src="https://img.shields.io/badge/Portfolio-4b5563?style=flat-square&labelColor=2b2b2b" alt="Portfolio"></p>
+
 Welcome to my Machine Learning Portfolio Repository.
 
 This repository serves as a centralized index for my machine learning projects.  
